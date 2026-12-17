@@ -1,0 +1,96 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.bg-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.5s ease;
+  padding: 20px;
+}
+
+.color-card {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px 30px;
+  border-radius: 20px;
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+.color-card h1 {
+  color: #222;
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.color-card p {
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.color-btn {
+  border: 2px solid white;
+  padding: 12px 18px;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease;
+}
+
+/* Yellow button par readable text */
+
+/* .color-btn[style*="Yellow"] {
+  color: #222;
+} */
+.color-btn:hover {
+  transform: translateY(-4px);
+}
+
+.color-card h3 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.reset-btn {
+  background: #222;
+  color: white;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.reset-btn:hover {
+  background: #444;
+}
+
+@media (max-width: 480px) {
+  .color-card {
+    padding: 30px 18px;
+  }
+
+  .color-card h1 {
+    font-size: 26px;
+  }
+}
